@@ -2838,6 +2838,7 @@
         "Adsupply": {
           "http://www.adsupply.com/": [
             "4dsply.com",
+            "ad.twinrdengine.com",
             "adsupply.com"
           ]
         }
@@ -3719,7 +3720,8 @@
         "Baidu": {
           "https://baidu.com": [
             "mediago.io",
-            "popin.cc"
+            "popin.cc",
+            "tracenep.bidnest.cc"
           ]
         }
       },
@@ -4443,6 +4445,7 @@
       {
         "Clickadu": {
           "https://clickadu.com/": [
+            "bartererfaxtingling.com",
             "bncloudfl.com",
             "campfirecroutondecorator.com",
             "deductgreedyheadroom.com",
@@ -5542,11 +5545,17 @@
       {
         "ExoClick": {
           "http://www.exoclick.com/": [
+            "chmsrv.com",
+            "chnsrv.com",
+            "eln7dc.com",
             "exdynsrv.com",
             "exoclick.com",
             "exosrv.com",
+            "opoxv.com",
+            "pemsrv.com",
             "realsrv.com",
-            "wpncdn.com"
+            "wpncdn.com",
+            "zlinkw.com"
           ]
         }
       },
@@ -14939,6 +14948,13 @@
         }
       },
       {
+        "ResponsiveAds": {
+          "https://responsiveads.com/": [
+            "analytics.responsiveads.com"
+          ]
+        }
+      },
+      {
         "Rezolve Ai": {
           "https://rezolve.com": [
             "betrad.com"
@@ -16264,6 +16280,7 @@
       {
         "Clickadu": {
           "https://clickadu.com/": [
+            "bartererfaxtingling.com",
             "campfirecroutondecorator.com",
             "deductgreedyheadroom.com",
             "demandingoverdriveunthread.com",
