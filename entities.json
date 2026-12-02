@@ -1821,11 +1821,13 @@
     "Adsupply": {
       "properties": [
         "4dsply.com",
-        "adsupply.com"
+        "adsupply.com",
+        "twinred.com"
       ],
       "resources": [
         "4dsply.com",
-        "adsupply.com"
+        "adsupply.com",
+        "twinrdengine.com"
       ]
     },
     "adsxtits.com": {
@@ -3562,6 +3564,7 @@
       "resources": [
         "baidu.com",
         "bdstatic.com",
+        "bidnest.cc",
         "mediago.io",
         "popin.cc"
       ]
@@ -5191,6 +5194,7 @@
         "clickadu.com"
       ],
       "resources": [
+        "bartererfaxtingling.com",
         "bncloudfl.com",
         "campfirecroutondecorator.com",
         "deductgreedyheadroom.com",
@@ -7505,11 +7509,17 @@
         "exoclick.com"
       ],
       "resources": [
+        "chmsrv.com",
+        "chnsrv.com",
+        "eln7dc.com",
         "exdynsrv.com",
         "exoclick.com",
         "exosrv.com",
+        "opoxv.com",
+        "pemsrv.com",
         "realsrv.com",
-        "wpncdn.com"
+        "wpncdn.com",
+        "zlinkw.com"
       ]
     },
     "Expa": {
@@ -15907,6 +15917,14 @@
         "reson8.com",
         "resonate.com",
         "resonateinsights.com"
+      ]
+    },
+    "ResponsiveAds": {
+      "properties": [
+        "responsiveads.com"
+      ],
+      "resources": [
+        "responsiveads.com"
       ]
     },
     "RetailRocket": {
