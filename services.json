@@ -3712,7 +3712,9 @@
       {
         "BackBeat Media": {
           "http://www.backbeatmedia.com/": [
-            "backbeatmedia.com"
+            "adserver1-images.backbeatmedia.com",
+            "adserver1.backbeatmedia.com",
+            "bullseye.backbeatmedia.com"
           ]
         }
       },
@@ -4170,7 +4172,8 @@
           "https://bytedance.com": [
             "pangle-ads.com",
             "tiktok.com",
-            "tiktokv.us"
+            "tiktokv.us",
+            "tiktokw.us"
           ]
         }
       },
@@ -6374,7 +6377,8 @@
         "ID5": {
           "http://id5.io/": [
             "eu-1-id5-sync.com",
-            "id5-sync.com"
+            "id5-sync.com",
+            "id5-tech.io"
           ]
         }
       },
