@@ -4594,6 +4594,7 @@
         "tiktokcdn-us.com",
         "tiktokcdn.com",
         "tiktokv.us",
+        "tiktokw.us",
         "ttwstatic.com"
       ]
     },
@@ -9794,7 +9795,8 @@
       ],
       "resources": [
         "eu-1-id5-sync.com",
-        "id5-sync.com"
+        "id5-sync.com",
+        "id5-tech.io"
       ]
     },
     "IDBLLC": {
