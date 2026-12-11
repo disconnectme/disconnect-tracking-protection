@@ -439,6 +439,16 @@
         "activengage.com"
       ]
     },
+    "ActiveProspect": {
+      "properties": [
+        "activeprospect.com",
+        "infutor.com",
+        "jornaya.com"
+      ],
+      "resources": [
+        "leadid.com"
+      ]
+    },
     "Act-On": {
       "properties": [
         "act-on.com",
@@ -2205,6 +2215,14 @@
       ],
       "resources": [
         "agilemeasure.com"
+      ]
+    },
+    "agma": {
+      "properties": [
+        "agma-mmc.de"
+      ],
+      "resources": [
+        "agma-analytics.de"
       ]
     },
     "Ai ACTIV": {
@@ -6240,12 +6258,13 @@
         "stormiq.com"
       ]
     },
-    "Dealfront ": {
+    "Dealfront": {
       "properties": [
         "dealfront.com"
       ],
       "resources": [
-        "leadfeeder.com"
+        "leadfeeder.com",
+        "lfeeder.com"
       ]
     },
     "Decide": {
@@ -16072,6 +16091,14 @@
       ],
       "resources": [
         "rmmonline.com"
+      ]
+    },
+    "ROI Media Consultants": {
+      "properties": [
+        "roimediaconsultants.com"
+      ],
+      "resources": [
+        "roimediaconsultants.com"
       ]
     },
     "Rokt": {

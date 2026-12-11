@@ -9549,6 +9549,13 @@
         }
       },
       {
+        "ROI Media Consultants": {
+          "https://roimediaconsultants.com/": [
+            "roimediaconsultants.com"
+          ]
+        }
+      },
+      {
         "Rokt": {
           "https://rokt.com": [
             "rokt.com"
@@ -13016,6 +13023,13 @@
         }
       },
       {
+        "ActiveProspect": {
+          "https://activeprospect.com/": [
+            "leadid.com"
+          ]
+        }
+      },
+      {
         "AddFreeStats": {
           "http://www.addfreestats.com/": [
             "3dstats.com",
@@ -13037,6 +13051,13 @@
         "Adstra": {
           "https://adstradata.com/": [
             "bluecava.com"
+          ]
+        }
+      },
+      {
+        "agma": {
+          "https://www.agma-mmc.de/": [
+            "agma-analytics.de"
           ]
         }
       },
@@ -13639,9 +13660,10 @@
         }
       },
       {
-        "Dealfront ": {
+        "Dealfront": {
           "https://dealfront.com": [
-            "leadfeeder.com"
+            "leadfeeder.com",
+            "lfeeder.com"
           ]
         }
       },
