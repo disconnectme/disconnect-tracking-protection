@@ -2985,6 +2985,7 @@
       {
         "AdWorldMedia": {
           "https://adworldmedia.com": [
+            "aaaconnect.info",
             "adultadworld.com"
           ]
         }
@@ -4446,11 +4447,20 @@
         }
       },
       {
+        "ClickAdilla": {
+          "https://clickadilla.com": [
+            "capndr.com",
+            "ntvpforever.com"
+          ]
+        }
+      },
+      {
         "Clickadu": {
           "https://clickadu.com/": [
             "bartererfaxtingling.com",
             "bncloudfl.com",
             "campfirecroutondecorator.com",
+            "coosync.com",
             "deductgreedyheadroom.com",
             "demandingoverdriveunthread.com",
             "earmuffpostnasalrisotto.com",
@@ -7743,6 +7753,7 @@
             "bat.bing.com",
             "bizo.com",
             "bizographics.com",
+            "c.bing.com",
             "drawbrid.ge",
             "msads.net",
             "oribi.io",
@@ -8873,6 +8884,13 @@
         "PinPoll": {
           "https://pinpoll.com/": [
             "pinpoll.com"
+          ]
+        }
+      },
+      {
+        "Pinterest": {
+          "http://pinterest.com/": [
+            "ct.pinterest.com"
           ]
         }
       },
@@ -10042,6 +10060,13 @@
         }
       },
       {
+        "Smi": {
+          "http://24smi.net": [
+            "pxltag.com"
+          ]
+        }
+      },
+      {
         "SMI2": {
           "https://smi2.ru/": [
             "smi2.ru"
@@ -10295,10 +10320,12 @@
       {
         "Stripchat": {
           "https://stripchat.com/": [
+            "marzaent.com",
             "stripchat.com",
             "stripst.com",
             "strpst.com",
-            "xlivrdr.com"
+            "xlivrdr.com",
+            "xxxjmp.com"
           ]
         }
       },
@@ -10819,6 +10846,8 @@
       {
         "TrafficStars": {
           "https://trafficstars.com/": [
+            "fozekikikiminu.com",
+            "juneworewyjyna.com",
             "trafficfactory.biz",
             "trafficfactory.com",
             "tsyndicate.com"
@@ -11685,6 +11714,7 @@
             "bluelithium.com",
             "brightroll.com",
             "btrll.com",
+            "c2shb.pubgw.yahoo.com",
             "dapper.net",
             "flurry.com",
             "interclick.com",
@@ -11696,6 +11726,7 @@
             "nexage.com",
             "oath.com",
             "overture.com",
+            "pbs.yahoo.com",
             "pictela.com",
             "pictela.net",
             "rightmedia.com",
@@ -14846,6 +14877,13 @@
         }
       },
       {
+        "Pinterest": {
+          "http://pinterest.com/": [
+            "log.pinterest.com"
+          ]
+        }
+      },
+      {
         "PixAnalytics": {
           "https://pixanalytics.com/": [
             "pixanalytics.com"
@@ -14907,6 +14945,13 @@
         "PubNub": {
           "https://pubnub.com": [
             "pubnub.com"
+          ]
+        }
+      },
+      {
+        "Qualtrics": {
+          "https://www.qualtrics.com": [
+            "sr.qualtrics.com"
           ]
         }
       },
