@@ -12729,6 +12729,14 @@
         }
       },
       {
+        "PubNub": {
+          "https://pubnub.com": [
+            "pndsn.com",
+            "pubnub.com"
+          ]
+        }
+      },
+      {
         "Qualtrics": {
           "https://www.qualtrics.com": [
             "qualtrics.com"
@@ -14938,13 +14946,6 @@
         "Prosus": {
           "https://prosus.com": [
             "despegar.com"
-          ]
-        }
-      },
-      {
-        "PubNub": {
-          "https://pubnub.com": [
-            "pubnub.com"
           ]
         }
       },
